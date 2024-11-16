@@ -1,7 +1,7 @@
 # Windows
 Windows are the foundations of Your widgets. A widget CANNOT exist without a window.
 ## Widget Window
-The most popular option, the Widget Window stays floating on-top, closes itself on <ESC> click and resizes to fit content by default. Its class name is `WidgetWindow` and its included in the main file. -todo-
+The most popular option, the Widget Window stays floating on-top, closes itself on ESC click and resizes to fit content by default. Its class name is `WidgetWindow` and its included in the main file. -todo-
 | Function | Purpose | Arguments |
 |---|---|---|
 | `set_size()` | Sets the size. | int width, int height |
