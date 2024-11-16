@@ -11,7 +11,7 @@ You click it. -todo-
 ## Label
 It shows text. -todo-
 
-# Seperator
+## Seperator
 Used for separating other Widgets.
 | Function | Purpose | Arguments |
 |---|---|---|
