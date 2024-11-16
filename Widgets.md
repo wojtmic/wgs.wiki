@@ -19,6 +19,7 @@ You click it and stuff happens. Also supports scrolling!
 | Function | Purpose | Arguments |
 |---|---|---|
 | `set_size()` | Sets the size of the button. | int width, int height |
+| `set_label()` | Sets the button's label. | str label |
 
 *Overrides - define a function with the same name to get effects! Information gets passed in as arguments*
 | Name | Effect | Information |
