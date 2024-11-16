@@ -15,7 +15,43 @@ The most popular option, the Widget Window stays floating on-top, closes itself 
 # Widgets
 The building blocks of Your creations, Widgets are buttons, labels, separators... basically everything!
 ## Button
-You click it. -todo-
+You click it and stuff happens. Also supports scrolling!
+| Function | Purpose | Arguments |
+|---|---|---|
+| `set_size()` | Sets the size of the button. | int width, int height |
+
+*Overrides - define a function with the same name to get effects! Information gets passed in as arguments*
+| Name | Effect | Information |
+|---|---|---|
+| `on_click()` | Runs code on **left** click. | none |
+| `on_click_right()` | Runs code on **right** click. | none|
+| `on_click_middle()` | Runs code on **middle/scroll** click. | none |
+| `on_scroll_up()` | Runs code on **up** scroll. | none|
+| `on_scroll_down()` | Runs code on **down** scroll. | none |
+| `on_scroll_left()` | Runs code on **left** scroll. | none|
+| `on_scroll_right()` | Runs code on **right** scroll. | none|
+
+Example:
+```python
+class MyButton(Button):
+    def __init__(self, label: str):
+        Button.__init__(self, label)
+    
+    def on_click(self):
+        print("Pressed!")
+    
+    def on_click_right(self):
+        print("Right click!")
+    
+    def on_click_middle(self):
+        print("Middle click!")
+    
+    def on_scroll_down(self):
+        print("Scrolled down!")
+    
+    def on_scroll_up(self):
+        print("Scrolled up!")
+```
 
 ## Label
 It shows text. -todo-
