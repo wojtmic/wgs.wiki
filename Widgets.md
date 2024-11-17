@@ -11,6 +11,7 @@ The most popular option, the Widget Window stays floating on-top, closes itself 
 | `close()` | Closes/destroys the window | none |
 | `apply_css()` | Applies CSS from the argument | str css |
 | `apply_css_file()` | Applies CSS from a file path | str path |
+| `add()` | Adds a widget | object widget |
 
 # Widgets
 The building blocks of Your creations, Widgets are buttons, labels, separators... basically everything!
